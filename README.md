@@ -14,10 +14,14 @@ I work directly with founders, executives, and operations teams to turn complex 
 ### Selected Open Source
 
 - **[arabic-pdf-rag](https://github.com/m0shaban/arabic-pdf-rag)** — Arabic PDF extraction, logical RTL restoration, and structural RAG chunking (`PyPI` · `MCP`).
+- **[arabic-docx-healer](https://github.com/m0shaban/arabic-docx-healer)** — ECMA-376 OpenXML RTL layout healer, table geometry repair, safe Arabic-Indic digits, and A4 page-budget compaction (`Python` · `MCP`).
+- **[ai-io-guard](https://github.com/m0shaban/ai-io-guard)** — Zero-dependency deterministic I/O firewall for AI agents: Read-Only Text-to-SQL guard, Magic-Byte/OOXML/Zip-Bomb inspector, symlink-safe path jail, and ReDoS guard (`Python` · `MCP`).
+- **[mena-domain-primitives](https://github.com/m0shaban/mena-domain-primitives)** — Zero-dependency TypeScript DDD primitives for MENA & GCC: 2/3-decimal integer Money (`EGP`/`SAR`/`AED`/`KWD`/`BHD`), ambiguity-safe E.164 phone resolution, and B2B deduplication (`TypeScript` · `MCP`).
 - **[llm-failover-router](https://github.com/m0shaban/llm-failover-router)** — Multi-provider LLM failover with circuit breaking and smart retries across cloud and local models (`PyPI` · `MCP`).
 - **[prompt-shield-guard](https://github.com/m0shaban/prompt-shield-guard)** — Zero-dependency English & Arabic prompt-injection detection and RAG context filtering (`PyPI` · `MCP`).
 - **[robovai-rbac](https://github.com/m0shaban/robovai-rbac)** — Multi-tenant RBAC, hierarchical permissions, and JWT authorization for Python APIs (`PyPI` · `MCP`).
 - **[robovai-ocr](https://github.com/m0shaban/robovai-ocr)** — Egyptian National ID (KYC) and Arabic/GCC license plate normalization engine (`PyPI` · `MCP`).
+- **[enterprise-ai-field-notes](https://m0shaban.github.io/enterprise-ai-field-notes/)** — Vendor-neutral production checklists, air-gapped deployment gates, Arabic RAG standards, and LLM TCO matrices (`CC BY-NC-SA 4.0`).
 
 ### Background & Stack
 
