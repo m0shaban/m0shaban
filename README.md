@@ -1,16 +1,16 @@
 <div align="center">
 
 <a href="https://nisronix.com">
-  <img src="./assets/hero-banner.svg" alt="Mohamed Shaban — Applied AI &amp; Solutions Engineer · Nisronix Systems" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Mohamed Shaban — Forward Deployed Engineer (FDE) &amp; AI Solutions Engineer · Nisronix Systems" width="100%" />
 </a>
 
 <br/><br/>
 
-[![Website](https://img.shields.io/badge/Nisronix-nisronix.com-ffb32c?style=for-the-badge&logo=google-chrome&logoColor=0b1b36)](https://nisronix.com)
+[![Nisronix](https://img.shields.io/badge/Nisronix-nisronix.com-ffb32c?style=for-the-badge&logo=google-chrome&logoColor=0b1b36)](https://nisronix.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-msalatmani-0b1b36?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/msalatmani)
 [![X](https://img.shields.io/badge/X-@mshabanai-0b1b36?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mshabanai)
-[![Email](https://img.shields.io/badge/Email-msalatmani%40gmail.com-163466?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msalatmani@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-16a34a?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201121891913)
+[![Business Email](https://img.shields.io/badge/Business-m.shaban%40nisronix.com-163466?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:m.shaban@nisronix.com)
+[![Personal Email](https://img.shields.io/badge/Personal-msalatmani%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msalatmani@gmail.com)
 
 </div>
 
@@ -18,59 +18,78 @@
 
 ## About
 
-I'm **Mohamed Shaban** — an **Applied AI & Solutions Engineer** (Mechatronics Engineering, Class of 2024) based in Cairo, building custom software and AI engineering systems at **[Nisronix](https://nisronix.com)**.
+I'm **Mohamed Shaban** — a **Forward Deployed Engineer (FDE) / AI Solutions Engineer** based in Cairo, founder of **[Nisronix](https://nisronix.com)** (custom enterprise software, AI systems, and digital transformation for Egypt & GCC).
 
-My work focuses on connecting real-world operational bottlenecks — factories, regulated document archives, ERP/portal workflows, and edge gates — to deterministic, production-ready software that runs **on-premise (air-gapped)** or **in the cloud**.
+I work directly with business leaders and operations teams to translate messy, real-world workflows — Arabic PDFs & tenders, ERP/portal bottlenecks, multi-tenant compliance, and KYC verification — into deterministic, production-ready software deployed **on-premise (air-gapped)** or **in the cloud**.
 
-- **Deterministic Core + AI Intake:** Use LLMs where inputs are messy (Arabic PDFs, RFQs, scanned documents, voice/WhatsApp) and deterministic code where accuracy is non-negotiable (pricing math, RBAC, ID validation, circuit-breaking).
-- **Verified Engineering Over Hype:** Every open-source package below ships with strict typing (`mypy --disallow-untyped-defs`), `ruff` linting, real fixtures, reproducible benchmarks, and cross-platform CI (`Ubuntu` · `Windows` · `macOS`, Python `3.10–3.14`).
+- **AI Intake + Deterministic Core:** Use LLMs where inputs are unstructured (Arabic documents, RFQs, scanned records, messages) and strict code where accuracy is non-negotiable (pricing math, RBAC, ID validation, circuit breaking).
+- **MCP-Ready & Verified:** All 5 open-source Python packages below ship with zero-dependency **Model Context Protocol (MCP)** stdio servers, strict `mypy` typing, `ruff` linting, real fixtures, reproducible benchmarks, and cross-platform CI (`Ubuntu` · `Windows` · `macOS`, Python `3.10–3.14`).
 
 ---
 
-## Architecture: One Open-Source Core, Three Focus Pillars
+## Architecture: 5 PyPI + MCP Packages Powering 3 Enterprise Pillars
 
 <div align="center">
-  <img src="./assets/architecture-3-pillars.svg" alt="Shared Open-Source Core powering 3 Engineering Pillars" width="100%" />
+  <img src="./assets/architecture-3-pillars.svg" alt="5 PyPI + MCP Open-Source Packages powering 3 Enterprise AI Pillars" width="100%" />
 </div>
 
 ---
 
-## Core Open-Source Python Packages (CI-Verified)
+## Core Open-Source Python Packages (Live on PyPI + MCP)
 
-| Package | What It Solves | Live CI | Measured Local Benchmark | Install |
-| :--- | :--- | :---: | :--- | :--- |
-| **[`arabic-pdf-rag`](https://github.com/m0shaban/arabic-pdf-rag)** | Automatic 3-mode Arabic RTL restoration, safe NFKC Shadda fix (`U+FC60`), and sentence/table-aware RAG chunking. | [![CI](https://github.com/m0shaban/arabic-pdf-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/arabic-pdf-rag/actions/workflows/ci.yml) | **100%** Arabic Hit@1 & **15/15** term recovery vs `0/15` raw `pypdf` (`14 ms` w/ PyMuPDF). | `pip install arabic-pdf-rag` |
-| **[`llm-failover-router`](https://github.com/m0shaban/llm-failover-router)** | Multi-provider LLM failover (`OpenAI`, `DeepSeek`, `Ollama`, `Anthropic`, `Gemini`) with per-provider Circuit Breaker & smart HTTP retries. | [![CI](https://github.com/m0shaban/llm-failover-router/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/llm-failover-router/actions/workflows/ci.yml) | **11.1x faster** during simulated primary outage (57/60 dead calls skipped). | `pip install llm-failover-router` |
-| **[`prompt-shield-guard`](https://github.com/m0shaban/prompt-shield-guard)** | Zero-dependency English & Arabic prompt-injection defender, deobfuscator (Harakat/Tatweel/zero-width/Base64), and RAG chunk filter. | [![CI](https://github.com/m0shaban/prompt-shield-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/prompt-shield-guard/actions/workflows/ci.yml) | **54.3 µs/prompt** (`~18.4k/s`), **100% F1** on 40-case EN/AR benchmark. | `pip install prompt-shield-guard` |
-| **[`robovai-rbac`](https://github.com/m0shaban/robovai-rbac)** | Multi-tenant RBAC, cycle-safe role inheritance, wildcard permissions, hardened JWT (`RFC 7518`), sync/async decorators & audit hooks. | [![CI](https://github.com/m0shaban/robovai-rbac/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/robovai-rbac/actions/workflows/ci.yml) | **5.11 µs/op** multi-tenant authorize (`~195k/s`); **114 µs** full HS256 JWT check. | `pip install robovai-rbac` |
-| **[`robovai-ocr`](https://github.com/m0shaban/robovai-ocr)** | Zero-dependency Egyptian 14-digit National ID parser/validator, Egyptian/Arabic ALPR plate normalizer & pluggable edge OCR engine. | [![CI](https://github.com/m0shaban/robovai-ocr/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/robovai-ocr/actions/workflows/ci.yml) | **7.85 µs/op** National ID parse (`~127k/s`); **16.0 µs/op** ALPR plate parse. | `pip install robovai-ocr` |
+| Package | Version | MCP Entry Point | Live CI | Verified Local Benchmark | Install |
+| :--- | :---: | :--- | :---: | :--- | :--- |
+| **[`arabic-pdf-rag`](https://github.com/m0shaban/arabic-pdf-rag)** | `v0.3.0` | `arabic-pdf-rag-mcp` | [![CI](https://github.com/m0shaban/arabic-pdf-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/arabic-pdf-rag/actions/workflows/ci.yml) | **100%** Arabic Hit@1 & **15/15** term recovery vs `0/15` raw `pypdf` (`14 ms` w/ PyMuPDF). | `pip install arabic-pdf-rag` |
+| **[`llm-failover-router`](https://github.com/m0shaban/llm-failover-router)** | `v0.3.0` | `llm-failover-router-mcp` | [![CI](https://github.com/m0shaban/llm-failover-router/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/llm-failover-router/actions/workflows/ci.yml) | **11.1x faster** during simulated primary outage (`57/60` dead calls skipped). | `pip install llm-failover-router` |
+| **[`prompt-shield-guard`](https://github.com/m0shaban/prompt-shield-guard)** | `v0.3.0` | `prompt-shield-guard-mcp` | [![CI](https://github.com/m0shaban/prompt-shield-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/prompt-shield-guard/actions/workflows/ci.yml) | **54.3 µs/prompt** (`~18.4k/s`), **100% F1** on 40-case EN/AR benchmark. | `pip install prompt-shield-guard` |
+| **[`robovai-rbac`](https://github.com/m0shaban/robovai-rbac)** | `v0.3.0` | `robovai-rbac-mcp` | [![CI](https://github.com/m0shaban/robovai-rbac/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/robovai-rbac/actions/workflows/ci.yml) | **5.11 µs/op** multi-tenant authorize (`~195k/s`); **114 µs** full HS256 JWT check. | `pip install robovai-rbac` |
+| **[`robovai-ocr`](https://github.com/m0shaban/robovai-ocr)** | `v4.0.0` | `robovai-ocr-mcp` | [![CI](https://github.com/m0shaban/robovai-ocr/actions/workflows/ci.yml/badge.svg)](https://github.com/m0shaban/robovai-ocr/actions/workflows/ci.yml) | **7.85 µs/op** Egypt ID (EN+AR govs) & **16.0 µs/op** EG/GCC ALPR parse. | `pip install robovai-ocr` |
+
+### MCP Quick-Connect (Claude Desktop / Cursor / Antigravity)
+
+```json
+{
+  "mcpServers": {
+    "arabic-pdf-rag": { "command": "arabic-pdf-rag-mcp" },
+    "prompt-shield-guard": { "command": "prompt-shield-guard-mcp" },
+    "robovai-ocr": { "command": "robovai-ocr-mcp" },
+    "robovai-rbac": {
+      "command": "robovai-rbac-mcp",
+      "env": { "ROBOVAI_RBAC_SECRET": "replace-with-32+-byte-secret" }
+    },
+    "llm-failover-router": {
+      "command": "llm-failover-router-mcp",
+      "env": { "LLM_ROUTER_ENABLE_OLLAMA": "1" }
+    }
+  }
+}
+```
 
 ---
 
-## Featured Systems & Hardware-to-AI Roots
+## Reference Architectures & Background
 
-| Repository | Focus | Summary |
-| :--- | :--- | :--- |
-| **[`secureai-rag`](https://github.com/m0shaban/secureai-rag)** | Air-Gapped Arabic RAG | Reference architecture composing `arabic-pdf-rag`, `prompt-shield-guard`, `robovai-rbac`, and `llm-failover-router` for private on-premise document intelligence. |
-| **[`robofy-parking-ai`](https://github.com/m0shaban/robofy-parking-ai)** | Edge Computer Vision | Offline-first ALPR & barrier-gate reference architecture pairing `robovai-ocr` and `robovai-rbac` with local SQLite buffering. |
-| **[`Oil-Skimmer-RC-Boat`](https://github.com/m0shaban/Oil-Skimmer-RC-Boat)** | Mechatronics & Robotics | B.Sc. Graduation Project (**Excellent** grade, CMRDI-sponsored) — ESP32-CAM teleoperated marine surface oil skimmer built and water-tested end-to-end. |
-| **[`AVR-SmartHome`](https://github.com/m0shaban/AVR-SmartHome)** | Bare-Metal Embedded C | Register-level ATmega32 layered firmware (`MCAL`: DIO/ADC/UART · `HAL`: CLCD/Keypad/LM35 · `APP`: state machine) with zero Arduino abstraction. |
+- **[`secureai-rag`](https://github.com/m0shaban/secureai-rag)** — Air-gapped Arabic RAG blueprint composing `arabic-pdf-rag`, `prompt-shield-guard`, `robovai-rbac`, and `llm-failover-router` for private on-premise enterprise knowledge systems.
+- **[`robofy-parking-ai`](https://github.com/m0shaban/robofy-parking-ai)** — Offline-first ALPR & smart-gate blueprint pairing `robovai-ocr` and `robovai-rbac` with local SQLite buffering.
+- **Engineering Foundation:** B.Sc. in **Mechatronics Engineering** (Class of 2024; CMRDI-sponsored graduation project [`Oil-Skimmer-RC-Boat`](https://github.com/m0shaban/Oil-Skimmer-RC-Boat), Excellent grade, plus bare-metal [`AVR-SmartHome`](https://github.com/m0shaban/AVR-SmartHome)) — grounding my systems-first approach to software and enterprise automation.
 
 ---
 
-## Core Engineering Stack
+## Core Technical Stack
 
-- **AI & Data Systems:** Python, FastAPI, Qdrant, PostgreSQL, Celery/Redis, Ollama / llama.cpp / vLLM, Arabic OCR & RAG, OR-Tools
-- **Web, Product & Automation:** TypeScript, Next.js, Docker, GitHub Actions CI/CD, Playwright / Portal Automation, WhatsApp & Arabic Voice Agents
-- **Hardware & Edge Roots:** C / Embedded AVR, ESP32 / ESP32-CAM, OpenCV, YOLO, Modbus / Industrial Interfacing
+- **AI, RAG & Interoperability:** Python, Model Context Protocol (MCP), Arabic PDF/RAG & OCR, Qdrant, Ollama / vLLM, Prompt Security & Guardrails, OR-Tools
+- **Enterprise Software & Delivery:** FastAPI, TypeScript, Next.js, PostgreSQL, Celery/Redis, Docker, Multi-Tenant RBAC/JWT, GitHub Actions CI/CD, Portal/ERP Automation
 
 ---
 
-## Connect & Work Together
+## Contact
 
-Building an air-gapped Arabic AI platform, deterministic quoting/ERP automation, or custom engineering system for Egypt & GCC?
+### Enterprise Projects & Digital Transformation (`Nisronix`)
+- 🌐 **Website:** **[nisronix.com](https://nisronix.com)** ([Book a Pilot](https://nisronix.com/book-pilot/))
+- 💼 **Direct:** [m.shaban@nisronix.com](mailto:m.shaban@nisronix.com) · **Company:** [info@nisronix.com](mailto:info@nisronix.com)
+- 🔗 **Nisronix LinkedIn:** [linkedin.com/company/nisronix](https://www.linkedin.com/company/nisronix/)
 
-- 🌐 **Company & Solutions:** **[nisronix.com](https://nisronix.com)** ([Book a Pilot](https://nisronix.com/book-pilot/))
-- 💼 **LinkedIn:** [linkedin.com/in/msalatmani](https://www.linkedin.com/in/msalatmani) · [Nisronix on LinkedIn](https://www.linkedin.com/company/nisronix/)
-- 🐦 **X:** [@mshabanai](https://x.com/mshabanai) · [@nisronix](https://x.com/nisronix)
+### Personal, FDE Roles & Open Source
+- 💼 **LinkedIn:** [linkedin.com/in/msalatmani](https://www.linkedin.com/in/msalatmani)
+- 🐦 **X:** [@mshabanai](https://x.com/mshabanai)
 - 📧 **Email:** [msalatmani@gmail.com](mailto:msalatmani@gmail.com)
