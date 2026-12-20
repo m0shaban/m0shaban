@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img" aria-label="Mohamed Shaban — Forward Deployed Engineer and AI Solutions Engineer at Nisronix">
+  <style>
+    .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  
+  <defs>
+    <pattern id="ban-dark-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#18212E" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ban-dark-fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#0D1117" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.95"/>
+    </linearGradient>
+    <marker id="ban-dark-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#6E8096" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ban-dark-arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ban-dark-arrow-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#4ADE80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ban-dark-arrow-bad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#F87171" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="272" rx="12" fill="#0D1117" stroke="#263040" stroke-width="1"/>
+  <rect width="1200" height="272" rx="12" fill="url(#ban-dark-grid)"/>
+  <rect width="1200" height="272" rx="12" fill="url(#ban-dark-fade)"/>
+
+  <!-- Top metadata bar -->
+  <line x1="0" y1="48" x2="1200" y2="48" stroke="#263040" stroke-width="1"/>
+  <circle cx="44" cy="24" r="4" fill="#4ADE80"/>
+  <text x="58" y="29" class="mono" font-size="12" fill="#9FB0C3">m0shaban</text>
+  <text x="148" y="29" class="mono" font-size="12" fill="#6E8096">/</text>
+  <text x="166" y="29" class="mono" font-size="12" fill="#9FB0C3">Cairo, Egypt</text>
+  <text x="1156" y="29" text-anchor="end" class="mono" font-size="12" fill="#6E8096">nisronix.com  ·  PyPI  ·  npm  ·  MCP</text>
+
+  <!-- Main identity block -->
+  <text x="44" y="124" class="sans" font-size="44" font-weight="600" letter-spacing="-0.03em" fill="#EDF2F7">Mohamed Shaban</text>
+  <text x="44" y="162" class="sans" font-size="20" font-weight="500" fill="#60A5FA">Forward Deployed Engineer · AI Solutions Engineer</text>
+  <text x="44" y="198" class="sans" font-size="15" font-weight="400" fill="#9FB0C3">Production AI systems, business software, and deterministic MCP tooling</text>
+  <text x="44" y="220" class="sans" font-size="15" font-weight="400" fill="#9FB0C3">for Arabic and MENA operations, on-premise or cloud.</text>
+
+  <!-- Right-side compact schematic motif -->
+  <g transform="translate(804, 76)">
+    <rect x="0" y="0" width="212" height="44" rx="8" fill="#131922" stroke="#263040" stroke-width="1"/>
+    <text x="16" y="27" class="mono" font-size="11" fill="#6E8096">01</text>
+    <text x="40" y="27" class="sans" font-size="13" font-weight="500" fill="#EDF2F7">Arabic Docs &amp; RAG</text>
+
+    <rect x="0" y="56" width="212" height="44" rx="8" fill="#131922" stroke="#263040" stroke-width="1"/>
+    <text x="16" y="83" class="mono" font-size="11" fill="#6E8096">02</text>
+    <text x="40" y="83" class="sans" font-size="13" font-weight="500" fill="#EDF2F7">Security &amp; Guardrails</text>
+
+    <rect x="0" y="112" width="212" height="44" rx="8" fill="#131922" stroke="#263040" stroke-width="1"/>
+    <text x="16" y="139" class="mono" font-size="11" fill="#6E8096">03</text>
+    <text x="40" y="139" class="sans" font-size="13" font-weight="500" fill="#EDF2F7">Routing &amp; MENA DDD</text>
+
+    <!-- Connector hairlines -->
+    <path d="M 212 22 L 244 22 L 244 78 L 264 78" fill="none" stroke="#364459" stroke-width="1.2"/>
+    <line x1="212" y1="78" x2="264" y2="78" stroke="#364459" stroke-width="1.2"/>
+    <path d="M 212 134 L 244 134 L 244 78 L 264 78" fill="none" stroke="#364459" stroke-width="1.2"/>
+    <circle cx="244" cy="78" r="3" fill="#60A5FA"/>
+
+    <!-- MCP endpoint box -->
+    <rect x="268" y="42" width="84" height="72" rx="8" fill="#17263D" stroke="#2B4A73" stroke-width="1"/>
+    <text x="310" y="75" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#60A5FA">MCP</text>
+    <text x="310" y="95" text-anchor="middle" class="mono" font-size="11" fill="#9FB0C3">8 servers</text>
+  </g>
+</svg>

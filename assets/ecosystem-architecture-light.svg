@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 448" width="1200" height="448" role="img" aria-label="m0shaban open-source MCP tooling architecture across Document Intelligence, Security, and Reliability">
+  <style>
+    .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  
+  <defs>
+    <pattern id="eco-light-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#F1F5F9" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="eco-light-fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+    <marker id="eco-light-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="eco-light-arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="eco-light-arrow-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="eco-light-arrow-bad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="448" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <rect width="1200" height="448" rx="12" fill="url(#eco-light-grid)"/>
+  <rect width="1200" height="448" rx="12" fill="url(#eco-light-fade)"/>
+
+  <!-- Header -->
+  <text x="40" y="40" class="sans" font-size="16" font-weight="600" fill="#0F172A">Open-source stack architecture</text>
+  <text x="1160" y="40" text-anchor="end" class="mono" font-size="12" fill="#64748B">8 packages · Python &amp; TypeScript · MIT</text>
+
+  <!-- Row 1: AI Clients -->
+  <rect x="40" y="60" width="1120" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="60" y="87" class="mono" font-size="11" fill="#64748B">Clients</text>
+  <line x1="126" y1="72" x2="126" y2="92" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="150" y="87" class="sans" font-size="13" font-weight="500" fill="#0F172A">Claude Desktop</text>
+  <text x="292" y="87" class="sans" font-size="13" font-weight="500" fill="#0F172A">Cursor</text>
+  <text x="380" y="87" class="sans" font-size="13" font-weight="500" fill="#0F172A">Windsurf</text>
+  <text x="480" y="87" class="sans" font-size="13" font-weight="500" fill="#0F172A">Antigravity</text>
+  <text x="600" y="87" class="sans" font-size="13" font-weight="500" fill="#475569">or direct Python / Node import</text>
+  <rect x="940" y="70" width="204" height="24" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="1042" y="86" text-anchor="middle" class="mono" font-size="11" fill="#1D4ED8">MCP stdio · JSON-RPC 2.0</text>
+
+  <!-- Connectors down to 3 pillars -->
+  <line x1="216" y1="104" x2="216" y2="128" stroke="#1D4ED8" stroke-width="1.4" marker-end="url(#eco-light-arrow-accent)"/>
+  <line x1="600" y1="104" x2="600" y2="128" stroke="#1D4ED8" stroke-width="1.4" marker-end="url(#eco-light-arrow-accent)"/>
+  <line x1="984" y1="104" x2="984" y2="128" stroke="#1D4ED8" stroke-width="1.4" marker-end="url(#eco-light-arrow-accent)"/>
+
+  <!-- Column 1: Document Intelligence -->
+  <rect x="40" y="132" width="352" height="244" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="160" class="mono" font-size="11" fill="#64748B">01</text>
+  <text x="80" y="160" class="sans" font-size="14" font-weight="600" fill="#0F172A">Document intelligence</text>
+  
+    <rect x="56" y="176" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="70" y="201" class="mono" font-size="13" font-weight="600" fill="#0F172A">arabic-pdf-rag</text>
+    <text x="362" y="201" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">PyPI 0.4.1</text>
+    <text x="70" y="221" class="sans" font-size="12" fill="#475569">RTL restore, OCR clean, RAG chunks</text>
+  
+    <rect x="56" y="244" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="70" y="269" class="mono" font-size="13" font-weight="600" fill="#0F172A">arabic-docx-healer</text>
+    <text x="362" y="269" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">PyPI 0.1.1</text>
+    <text x="70" y="289" class="sans" font-size="12" fill="#475569">ECMA-376 OpenXML RTL repair</text>
+  
+    <rect x="56" y="312" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="70" y="337" class="mono" font-size="13" font-weight="600" fill="#0F172A">robovai-ocr</text>
+    <text x="362" y="337" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">PyPI 4.0.0</text>
+    <text x="70" y="357" class="sans" font-size="12" fill="#475569">Egypt National ID &amp; plate parsing</text>
+
+  <!-- Column 2: Security & Governance -->
+  <rect x="424" y="132" width="352" height="244" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="440" y="160" class="mono" font-size="11" fill="#64748B">02</text>
+  <text x="464" y="160" class="sans" font-size="14" font-weight="600" fill="#0F172A">Security &amp; governance</text>
+  
+    <rect x="440" y="176" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="454" y="201" class="mono" font-size="13" font-weight="600" fill="#0F172A">ai-io-guard</text>
+    <text x="746" y="201" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">PyPI 0.1.2</text>
+    <text x="454" y="221" class="sans" font-size="12" fill="#475569">SQL, OOXML, Zip-Bomb &amp; path jail</text>
+  
+    <rect x="440" y="244" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="454" y="269" class="mono" font-size="13" font-weight="600" fill="#0F172A">prompt-shield-guard</text>
+    <text x="746" y="269" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">PyPI 0.3.0</text>
+    <text x="454" y="289" class="sans" font-size="12" fill="#475569">EN/AR injection &amp; RAG guardrail</text>
+  
+    <rect x="440" y="312" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="454" y="337" class="mono" font-size="13" font-weight="600" fill="#0F172A">robovai-rbac</text>
+    <text x="746" y="337" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">PyPI 0.3.0</text>
+    <text x="454" y="357" class="sans" font-size="12" fill="#475569">Multi-tenant RBAC &amp; JWT checks</text>
+
+  <!-- Column 3: Reliability & MENA Primitives -->
+  <rect x="808" y="132" width="352" height="244" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="824" y="160" class="mono" font-size="11" fill="#64748B">03</text>
+  <text x="848" y="160" class="sans" font-size="14" font-weight="600" fill="#0F172A">Reliability &amp; MENA primitives</text>
+  
+    <rect x="824" y="176" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="838" y="201" class="mono" font-size="13" font-weight="600" fill="#0F172A">llm-failover-router</text>
+    <text x="1130" y="201" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">PyPI 0.3.0</text>
+    <text x="838" y="221" class="sans" font-size="12" fill="#475569">Circuit breaker &amp; multi-LLM retries</text>
+  
+    <rect x="824" y="244" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="838" y="269" class="mono" font-size="13" font-weight="600" fill="#0F172A">mena-domain-primitives</text>
+    <text x="1130" y="269" text-anchor="end" class="mono" font-size="11" fill="#1D4ED8">npm 0.1.1</text>
+    <text x="838" y="289" class="sans" font-size="12" fill="#475569">Money, E.164 phones &amp; B2B dedup</text>
+
+  <rect x="824" y="312" width="320" height="60" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="838" y="337" class="mono" font-size="13" font-weight="600" fill="#1D4ED8">enterprise-ai-field-notes</text>
+  <text x="1130" y="337" text-anchor="end" class="mono" font-size="11" fill="#475569">Docs</text>
+  <text x="838" y="357" class="sans" font-size="12" fill="#475569">Air-gapped gates &amp; TCO checklists</text>
+
+  <!-- Bottom foundation bar -->
+  <rect x="40" y="392" width="1120" height="36" rx="8" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="62" cy="410" r="3.5" fill="#15803D"/>
+  <text x="76" y="414" class="mono" font-size="11" fill="#475569">Runs offline &amp; on-premise  ·  Verified CI across Python 3.10–3.14 &amp; Node 20–24  ·  All 8 submitted to Glama.ai  ·  CC BY-NC-SA 4.0 field notes</text>
+</svg>
